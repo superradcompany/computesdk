@@ -1803,8 +1803,8 @@ importers:
         specifier: workspace:*
         version: link:../provider
       '@groundbox/sdk':
-        specifier: ^0.6.62
-        version: 0.6.62
+        specifier: ^0.6.64
+        version: 0.6.64
       computesdk:
         specifier: workspace:*
         version: link:../computesdk
@@ -3370,8 +3370,8 @@ importers:
         specifier: workspace:*
         version: link:../computesdk
       withruntime:
-        specifier: ^1.28.2
-        version: 1.28.2
+        specifier: ^1.28.8
+        version: 1.28.8
     devDependencies:
       '@computesdk/test-utils':
         specifier: workspace:*
@@ -3774,8 +3774,8 @@ importers:
         specifier: workspace:*
         version: link:../provider
       '@tangle-network/sandbox':
-        specifier: 1.0.1135
-        version: 1.0.1135
+        specifier: 1.0.1137
+        version: 1.0.1137
       computesdk:
         specifier: workspace:*
         version: link:../computesdk
@@ -5490,8 +5490,8 @@ packages:
     peerDependencies:
       graphql: ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
 
-  '@groundbox/sdk@0.6.62':
-    resolution: {integrity: sha512-aGBPtYcpIGGGAbUneGepZSdRthVmFfTTmKkeQ2cc/P92BsibzXud7nOTkmwXhnmHBlSccvsH4lUGC/Vod4E+0g==}
+  '@groundbox/sdk@0.6.64':
+    resolution: {integrity: sha512-rc8bBczuNadyo31++t/x+/CsixsLVMHygnlGnJJqohO1XP0Y4tWdaTj8DSwJWaS9J83RdnlKA3QghGHni5vTDw==}
     engines: {node: '>=20'}
 
   '@grpc/grpc-js@1.13.4':
@@ -7032,14 +7032,14 @@ packages:
       '@modelcontextprotocol/sdk':
         optional: true
 
-  '@tangle-network/agent-interface@5.10.54':
-    resolution: {integrity: sha512-BSmzzHN0mMvS5Bej9BcX73ycUKf+Gi2N6yGKeKW9ziPN1Jonzb9rGSug4TmZTCvRGxviYihyFul5qTtNdLjWdg==}
+  '@tangle-network/agent-interface@5.10.56':
+    resolution: {integrity: sha512-PaJk1TohpyJ66hmQWu5KchyBTA5xFfUquosJTiATWLjrz5NMnoh3/mj+XJdC2MMkLXPJW9SRQFVd8dHOgZMB4g==}
 
   '@tangle-network/agent-trace-contract@2.2.2':
     resolution: {integrity: sha512-46CGFTHw1E+Fvykjdf3tS0ysQugv+DdM9TptHjALVeFzO+Z4Baiw6XWJLYiP3fx/UEk3QCIiITD1qoPi8XfgkA==}
 
-  '@tangle-network/sandbox@1.0.1135':
-    resolution: {integrity: sha512-ob5tnPdj2IAGJ+FB1SKbqp/S1JmIGsRHtDJY4q+UEoN5DA36B18oxMPPswN7MPzUB+sBWSYtjE+eHUPibd1Fxw==}
+  '@tangle-network/sandbox@1.0.1137':
+    resolution: {integrity: sha512-hj47iMW+BxNDLdwU2+atOPfpnWwXJqZe3ccOj8Gen/xM4EvG79iI/Y9AgqfP0XCFouSHIJOZkK4mqrmY3PF/XQ==}
     peerDependencies:
       '@mastra/core': '*'
       '@modelcontextprotocol/sdk': '*'
@@ -11477,8 +11477,8 @@ packages:
     resolution: {integrity: sha512-c9bZp7b5YtRj2wOe6dlj32MK+Bx/M/d+9VB2SHM1OtsUHR0aV0tdP6DWh/iMt0kWi1t5g1Iudu6hQRNd1A4PVA==}
     engines: {node: '>=18'}
 
-  withruntime@1.28.2:
-    resolution: {integrity: sha512-zDwc85cbQ4vTXWGli791Q4Rnl5myW9+48a9d0B/FZBn1dJuLwEPfv6eRVQFuZekE445adKcsINiyrHIxLqCYaw==}
+  withruntime@1.28.8:
+    resolution: {integrity: sha512-yI2iipnC0NqCOoy92V/q45Sd2Mn/EZ92EgsECPDNjO4F4rCL4u+3laX5CTQMQV3SaFxGZnGjmtWcScEzwZPfbw==}
     engines: {node: '>=22.12'}
     hasBin: true
     peerDependencies:
@@ -13103,7 +13103,7 @@ snapshots:
     dependencies:
       graphql: 16.14.2
 
-  '@groundbox/sdk@0.6.62':
+  '@groundbox/sdk@0.6.64':
     dependencies:
       yaml: 2.9.1
       zod: 4.6.7
@@ -14865,11 +14865,11 @@ snapshots:
 
   '@tangle-network/agent-core@1.0.7':
     dependencies:
-      '@tangle-network/agent-interface': 5.10.54
+      '@tangle-network/agent-interface': 5.10.56
       '@tangle-network/agent-trace-contract': 2.2.2
       zod: 4.6.7
 
-  '@tangle-network/agent-interface@5.10.54':
+  '@tangle-network/agent-interface@5.10.56':
     dependencies:
       '@noble/hashes': 2.4.0
       spdx-expression-parse: 5.0.0
@@ -14877,10 +14877,10 @@ snapshots:
 
   '@tangle-network/agent-trace-contract@2.2.2': {}
 
-  '@tangle-network/sandbox@1.0.1135':
+  '@tangle-network/sandbox@1.0.1137':
     dependencies:
       '@tangle-network/agent-core': 1.0.7
-      '@tangle-network/agent-interface': 5.10.54
+      '@tangle-network/agent-interface': 5.10.56
       '@tangle-network/agent-trace-contract': 2.2.2
       zod: 4.6.7
     optionalDependencies:
@@ -20383,7 +20383,7 @@ snapshots:
     dependencies:
       string-width: 7.2.0
 
-  withruntime@1.28.2: {}
+  withruntime@1.28.8: {}
 
   word-wrap@1.2.5: {}
 
