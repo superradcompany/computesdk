@@ -1452,8 +1452,8 @@ importers:
         specifier: workspace:*
         version: link:../provider
       '@daytona/sdk':
-        specifier: ^2.19.0
-        version: 2.19.0(@opentelemetry/api@1.10.0)(bufferutil@4.1.0)(utf-8-validate@6.0.6)
+        specifier: ^2.20.0
+        version: 2.20.0(@opentelemetry/api@1.10.0)(bufferutil@4.1.0)(utf-8-validate@6.0.6)
       computesdk:
         specifier: workspace:*
         version: link:../computesdk
@@ -1803,8 +1803,8 @@ importers:
         specifier: workspace:*
         version: link:../provider
       '@groundbox/sdk':
-        specifier: ^0.6.77
-        version: 0.6.77
+        specifier: ^0.6.78
+        version: 0.6.78
       computesdk:
         specifier: workspace:*
         version: link:../computesdk
@@ -3370,8 +3370,8 @@ importers:
         specifier: workspace:*
         version: link:../computesdk
       withruntime:
-        specifier: ^1.41.0
-        version: 1.41.0
+        specifier: ^1.47.0
+        version: 1.47.0
     devDependencies:
       '@computesdk/test-utils':
         specifier: workspace:*
@@ -4842,8 +4842,8 @@ packages:
   '@daytona/api-client@0.244.0':
     resolution: {integrity: sha512-7RT+67IY8Mw11B2Lo9EO6VzVACMo+3Fbsx37gQFTweLt5e3J2E5+F/ry03ezZLdgVBXi2Cnl0vT2RxTYgmqpAA==}
 
-  '@daytona/sdk@2.19.0':
-    resolution: {integrity: sha512-nFquYkQ0p0iOv0TMXkC1t1dF5X/KXYt2hpA2hPlVZ0Xn5IXxT+rluVCdLLAWJRVVulOXtM/np6yu3VziBgCSjg==}
+  '@daytona/sdk@2.20.0':
+    resolution: {integrity: sha512-MA3IAU7k96hrrsNMWlCh1dD68FXRFFWjB9a37UNyIKhyYaL5xcPMkbTUtQb14EqX5ZM/6J93kZl7mgm9wEBxAg==}
     engines: {node: '>=22.15.0'}
     peerDependencies:
       '@opentelemetry/api': ^1.10.0
@@ -5495,8 +5495,8 @@ packages:
     peerDependencies:
       graphql: ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
 
-  '@groundbox/sdk@0.6.77':
-    resolution: {integrity: sha512-GUDENggsuZMk9GF39MHo46pYo/czcyllsaqPz/RwDk2HYwgXMyl3ivS+oD22Sm+5VTOEeEDSIpXUlcSV5Z9utw==}
+  '@groundbox/sdk@0.6.78':
+    resolution: {integrity: sha512-qLX32bLjta07XL7lj+MWQSez00Z7NtrYFzcT/vtf/QBHLvVez1Kp1ZmJOYO5H0tPKK6+FBiYI/02rSNwTOvU8g==}
     engines: {node: '>=20'}
 
   '@grpc/grpc-js@1.13.4':
@@ -10156,10 +10156,6 @@ packages:
     resolution: {integrity: sha512-JU3teHTNjmE2VCGFzuY8EXzCDVwEqB2a8fsIvwaStHhAWJEeVd1o1QD80CU6+ZdEXXSLbSsuLwJjkCBWqRQUVA==}
     engines: {node: '>=8.6'}
 
-  picomatch@4.0.3:
-    resolution: {integrity: sha512-5gTmgEY/sqK6gFXLIsQNH19lWb4ebPDLA4SdLP7dsWkIXHWlG66oPuVvXSGFPppYZz8ZDZq0dYYrbHfBCVUb1Q==}
-    engines: {node: '>=12'}
-
   picomatch@4.0.7:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
@@ -11482,8 +11478,8 @@ packages:
     resolution: {integrity: sha512-c9bZp7b5YtRj2wOe6dlj32MK+Bx/M/d+9VB2SHM1OtsUHR0aV0tdP6DWh/iMt0kWi1t5g1Iudu6hQRNd1A4PVA==}
     engines: {node: '>=18'}
 
-  withruntime@1.41.0:
-    resolution: {integrity: sha512-SUDFQE5Ug4zOoM0BLxNgsXBeaR2e/DyW2ywt6ptafJ1Fq66S0Hxne2u3Km7ZZp+GkwI5ZtNNbN2ULPb9+Mp6Cw==}
+  withruntime@1.47.0:
+    resolution: {integrity: sha512-I3jjpH+tsEd6dsU0U8g9Nph/JIZA/99EZz+pmalZg5+S5Z+Gwbszy0wABL5WhLAti1wkXdLZXRm7ynJbCdqDIg==}
     engines: {node: '>=22.12'}
     hasBin: true
     peerDependencies:
@@ -12598,7 +12594,7 @@ snapshots:
   '@computesdk/daytona@1.7.77(@opentelemetry/api@1.10.0)(bufferutil@4.1.0)(utf-8-validate@6.0.6)':
     dependencies:
       '@computesdk/provider': 2.1.39
-      '@daytona/sdk': 2.19.0(@opentelemetry/api@1.10.0)(bufferutil@4.1.0)(utf-8-validate@6.0.6)
+      '@daytona/sdk': 2.20.0(@opentelemetry/api@1.10.0)(bufferutil@4.1.0)(utf-8-validate@6.0.6)
       computesdk: 4.1.33
     transitivePeerDependencies:
       - '@opentelemetry/api'
@@ -12722,7 +12718,7 @@ snapshots:
       - debug
       - supports-color
 
-  '@daytona/sdk@2.19.0(@opentelemetry/api@1.10.0)(bufferutil@4.1.0)(utf-8-validate@6.0.6)':
+  '@daytona/sdk@2.20.0(@opentelemetry/api@1.10.0)(bufferutil@4.1.0)(utf-8-validate@6.0.6)':
     dependencies:
       '@aws-sdk/client-s3': 3.1197.0
       '@aws-sdk/lib-storage': 3.1177.0(@aws-sdk/client-s3@3.1197.0)
@@ -13119,7 +13115,7 @@ snapshots:
     dependencies:
       graphql: 16.14.2
 
-  '@groundbox/sdk@0.6.77':
+  '@groundbox/sdk@0.6.78':
     dependencies:
       yaml: 2.9.1
       zod: 4.6.7
@@ -16862,10 +16858,6 @@ snapshots:
     dependencies:
       reusify: 1.1.0
 
-  fdir@6.5.0(picomatch@4.0.3):
-    optionalDependencies:
-      picomatch: 4.0.3
-
   fdir@6.5.0(picomatch@4.0.7):
     optionalDependencies:
       picomatch: 4.0.7
@@ -18703,8 +18695,6 @@ snapshots:
 
   picomatch@2.3.1: {}
 
-  picomatch@4.0.3: {}
-
   picomatch@4.0.7: {}
 
   picture-tuber@1.0.2:
@@ -19745,8 +19735,8 @@ snapshots:
 
   tinyglobby@0.2.15:
     dependencies:
-      fdir: 6.5.0(picomatch@4.0.3)
-      picomatch: 4.0.3
+      fdir: 6.5.0(picomatch@4.0.7)
+      picomatch: 4.0.7
 
   tinyglobby@0.2.17:
     dependencies:
@@ -20403,7 +20393,7 @@ snapshots:
     dependencies:
       string-width: 7.2.0
 
-  withruntime@1.41.0: {}
+  withruntime@1.47.0: {}
 
   word-wrap@1.2.5: {}
 
