@@ -3370,8 +3370,8 @@ importers:
         specifier: workspace:*
         version: link:../computesdk
       withruntime:
-        specifier: ^1.47.0
-        version: 1.47.0
+        specifier: ^1.47.8
+        version: 1.47.8
     devDependencies:
       '@computesdk/test-utils':
         specifier: workspace:*
@@ -11478,8 +11478,8 @@ packages:
     resolution: {integrity: sha512-c9bZp7b5YtRj2wOe6dlj32MK+Bx/M/d+9VB2SHM1OtsUHR0aV0tdP6DWh/iMt0kWi1t5g1Iudu6hQRNd1A4PVA==}
     engines: {node: '>=18'}
 
-  withruntime@1.47.0:
-    resolution: {integrity: sha512-I3jjpH+tsEd6dsU0U8g9Nph/JIZA/99EZz+pmalZg5+S5Z+Gwbszy0wABL5WhLAti1wkXdLZXRm7ynJbCdqDIg==}
+  withruntime@1.47.8:
+    resolution: {integrity: sha512-IbtlTBqRBYS15iWDgRF/US5c8qMM9pOis7U2r2FKMv8e2CQqxGob6yJhi7xupWScBX55dmEGQOLroiVU08WVMg==}
     engines: {node: '>=22.12'}
     hasBin: true
     peerDependencies:
@@ -20393,7 +20393,7 @@ snapshots:
     dependencies:
       string-width: 7.2.0
 
-  withruntime@1.47.0: {}
+  withruntime@1.47.8: {}
 
   word-wrap@1.2.5: {}
 
