@@ -1803,8 +1803,8 @@ importers:
         specifier: workspace:*
         version: link:../provider
       '@groundbox/sdk':
-        specifier: ^0.6.102
-        version: 0.6.102
+        specifier: ^0.6.110
+        version: 0.6.110
       computesdk:
         specifier: workspace:*
         version: link:../computesdk
@@ -3370,8 +3370,8 @@ importers:
         specifier: workspace:*
         version: link:../computesdk
       withruntime:
-        specifier: ^1.83.7
-        version: 1.83.7
+        specifier: ^1.86.0
+        version: 1.86.0
     devDependencies:
       '@computesdk/test-utils':
         specifier: workspace:*
@@ -5563,8 +5563,8 @@ packages:
     peerDependencies:
       graphql: ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
 
-  '@groundbox/sdk@0.6.102':
-    resolution: {integrity: sha512-kx3eh7iE9RnOhy0/AhmDciPTgvE42+4Qrx30yZh+Yb3J+pSbOXoc1dgzBXTYNQiZEuLlajl5SSUW0joPXWuBow==}
+  '@groundbox/sdk@0.6.110':
+    resolution: {integrity: sha512-w0SXEK03GVQxw4o+xz3oj86msplZ583U5sb82sbNkVafcET78Gc6ClgFMTpnXU0H5Z50W/xVRDNkgkpNIChs5Q==}
     engines: {node: '>=20'}
 
   '@grpc/grpc-js@1.13.4':
@@ -11558,8 +11558,8 @@ packages:
     resolution: {integrity: sha512-c9bZp7b5YtRj2wOe6dlj32MK+Bx/M/d+9VB2SHM1OtsUHR0aV0tdP6DWh/iMt0kWi1t5g1Iudu6hQRNd1A4PVA==}
     engines: {node: '>=18'}
 
-  withruntime@1.83.7:
-    resolution: {integrity: sha512-IaBeqQuGLIyOgEg8PKv9tkawrtdYNrNK7hUrOkRqwtX14Nde6N4VqBIWPS/jCmLOExYWr8xYC0TtkBMrdxIuzQ==}
+  withruntime@1.86.0:
+    resolution: {integrity: sha512-XJHFF87G23mNNMS4oEP1ta6YXWeNEPXyMkvK0Po5d7qUF0EM9MBYXHEBvhqMzBKPi87l1yX3iewSVSos3/NYiw==}
     engines: {node: '>=22.12'}
     hasBin: true
     peerDependencies:
@@ -13353,7 +13353,7 @@ snapshots:
     dependencies:
       graphql: 16.14.2
 
-  '@groundbox/sdk@0.6.102':
+  '@groundbox/sdk@0.6.110':
     dependencies:
       yaml: 2.9.1
       zod: 4.6.7
@@ -17620,7 +17620,7 @@ snapshots:
       type-fest: 4.41.0
       widest-line: 5.0.0
       wrap-ansi: 9.0.2
-      ws: 8.23.1(bufferutil@4.1.0)(utf-8-validate@6.0.6)
+      ws: 8.23.4(bufferutil@4.1.0)(utf-8-validate@6.0.6)
       yoga-layout: 3.2.1
     transitivePeerDependencies:
       - bufferutil
@@ -17838,7 +17838,7 @@ snapshots:
       whatwg-encoding: 3.1.1
       whatwg-mimetype: 4.0.0
       whatwg-url: 14.2.0
-      ws: 8.23.1(bufferutil@4.1.0)(utf-8-validate@6.0.6)
+      ws: 8.23.4(bufferutil@4.1.0)(utf-8-validate@6.0.6)
       xml-name-validator: 5.0.0
     transitivePeerDependencies:
       - bufferutil
@@ -20646,7 +20646,7 @@ snapshots:
     dependencies:
       string-width: 7.2.0
 
-  withruntime@1.83.7: {}
+  withruntime@1.86.0: {}
 
   word-wrap@1.2.5: {}
 
